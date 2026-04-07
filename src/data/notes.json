@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Git Basics",
+    "content": "Git is version control",
+    "author": "user1"
+  },
+  {
+    "id": 2,
+    "title": "React Intro",
+    "content": "React is frontend library",
+    "author": "user2"
+  }
+]
