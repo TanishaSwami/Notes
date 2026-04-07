@@ -10,5 +10,11 @@
     "title": "React Intro",
     "content": "React is frontend library",
     "author": "user2"
-  }
+  },
+  {
+  "id": 3,
+  "title": "Git Basics",
+  "content": "This is my new change",
+  "author": "user2"
+}
 ]
